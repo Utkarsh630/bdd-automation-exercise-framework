@@ -1,0 +1,71 @@
+{
+  "users": {
+    "valid": [
+      {
+        "username": "Test User",
+        "email": "testuser@example.com",
+        "password": "Test@12345",
+        "title": "Mr",
+        "firstName": "John",
+        "lastName": "Doe",
+        "company": "Test Company",
+        "address": "123 Test Street",
+        "country": "United States",
+        "state": "California",
+        "city": "Los Angeles",
+        "zipcode": "90001",
+        "mobile": "1234567890",
+        "newsletter": true,
+        "optin": false
+      },
+      {
+        "username": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "password": "Jane@2024",
+        "title": "Mrs",
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "company": "Smith Corp",
+        "address": "456 Oak Avenue",
+        "country": "Canada",
+        "state": "Ontario",
+        "city": "Toronto",
+        "zipcode": "M5H 2N2",
+        "mobile": "9876543210",
+        "newsletter": true,
+        "optin": false
+      }
+    ],
+    "invalid": {
+      "login": [
+        {
+          "email": "wrong@email.com",
+          "password": "wrongpass",
+          "expectedError": "Your email or password is incorrect!"
+        },
+        {
+          "email": "",
+          "password": "Test@123",
+          "expectedError": "Email is required"
+        }
+      ],
+      "registration": [
+        {
+          "name": "Existing User",
+          "email": "existing@email.com",
+          "expectedError": "Email Address already exist!"
+        }
+      ]
+    },
+    "boundary": {
+      "name": {
+        "minLength": "A",
+        "maxLength": "ThisIsAVeryLongNameThatTestsTheMaximumCharacterLimitForRegistrationFormsInWebApplications"
+      },
+      "password": {
+        "weak": "123",
+        "strong": "P@ssw0rd!VeryStrongPassword123"
+      }
+    }
+  }
+}
